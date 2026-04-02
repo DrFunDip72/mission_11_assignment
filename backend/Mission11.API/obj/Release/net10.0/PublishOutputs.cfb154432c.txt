@@ -1,4 +1,5 @@
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\Mission11.API.exe
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\publish\publish\web.config
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\publish\web.config
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\appsettings.Development.json
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\appsettings.json
@@ -7,6 +8,11 @@ C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\p
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\publish\Mission11.API.deps.json
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\publish\Mission11.API.runtimeconfig.json
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\publish\Mission11.API.staticwebassets.endpoints.json
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\publish\publish\appsettings.Development.json
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\publish\publish\appsettings.json
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\publish\publish\Mission11.API.deps.json
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\publish\publish\Mission11.API.runtimeconfig.json
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\publish\publish\Mission11.API.staticwebassets.endpoints.json
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\Bookstore.sqlite
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\Mission11.API.dll
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\publish\Mission11.API.deps.json

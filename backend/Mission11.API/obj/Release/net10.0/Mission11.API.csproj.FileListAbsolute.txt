@@ -71,3 +71,9 @@ C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\b
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\bin\Release\net10.0\publish\Mission11.API.deps.json
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\bin\Release\net10.0\publish\Mission11.API.runtimeconfig.json
 C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\bin\Release\net10.0\publish\Mission11.API.staticwebassets.endpoints.json
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\bin\Release\net10.0\publish\publish\web.config
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\bin\Release\net10.0\publish\publish\appsettings.Development.json
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\bin\Release\net10.0\publish\publish\appsettings.json
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\bin\Release\net10.0\publish\publish\Mission11.API.deps.json
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\bin\Release\net10.0\publish\publish\Mission11.API.runtimeconfig.json
+C:\Users\justi\Desktop\BYU\IS 413\Assignments\Mission 11\backend\Mission11.API\bin\Release\net10.0\publish\publish\Mission11.API.staticwebassets.endpoints.json
